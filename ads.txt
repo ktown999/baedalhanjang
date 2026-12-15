@@ -1,0 +1,3 @@
+# 배달한장 v1.0 — 광고 미게재 상태입니다.
+# Google AdSense 승인 후 아래 형식으로 실제 게시자 ID를 넣으세요.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

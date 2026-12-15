@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="배달한장">
+  <rect width="64" height="64" rx="16" fill="#d8461b"/>
+  <path d="M14 24h22l8 8v10a4 4 0 0 1-4 4H16a2 2 0 0 1-2-2V24z" fill="#fff"/>
+  <circle cx="22" cy="46" r="5" fill="#17191d"/>
+  <circle cx="40" cy="46" r="5" fill="#17191d"/>
+  <path d="M44 28h8l-2 6h-6z" fill="#ffd9c8"/>
+  <text x="32" y="41" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#d8461b" text-anchor="middle">한</text>
+</svg>

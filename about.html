@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배달한장 소개 — 만든 이유와 계산 원칙</title>
+<meta name="description" content="배달한장은 배달앱 3사 실수령액·메뉴 가격 역산·월 손익을 한 화면에서 계산하는 무료 웹 도구입니다. 만든 이유, 계산 원칙, 요율 출처와 한계를 밝힙니다.">
+<link rel="canonical" href="https://ktown999.github.io/baedalhanjang/about.html">
+<meta name="theme-color" content="#d8461b">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>(function(){try{var t=localStorage.getItem('baedal.theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">한</span><span>배달한장</span></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="index.html">계산기</a>
+      <a href="guide/delivery-fees-2026.html">수수료 정리</a>
+      <a href="guide/menu-price.html">메뉴 가격</a>
+      <a href="about.html" aria-current="page">소개</a>
+      <button class="icon-btn" type="button" aria-label="화면 테마 바꾸기" onclick="var d=document.documentElement.getAttribute('data-theme')==='dark';if(d){document.documentElement.removeAttribute('data-theme');}else{document.documentElement.setAttribute('data-theme','dark');}try{localStorage.setItem('baedal.theme',d?'light':'dark');}catch(e){}">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap prose">
+  <section class="hero" style="padding-bottom:0">
+    <div class="eyebrow"><span aria-hidden="true">●</span> 배달한장 v1.0 · 2026-12-16</div>
+    <h1>배달은 열심히 하는데,<br>남는 게 없는 이유를 숫자로</h1>
+    <p class="lede">배달앱 정산서는 항목이 많고 이름이 앱마다 다릅니다. 중개이용료, 결제정산수수료, 배달비, 부가세, 사장님 부담 할인 — 다 빼고 나면 한 건에 얼마가 남는지 바로 답해 주는 도구가 필요했습니다. 배달한장은 그 질문 하나에서 시작했습니다.</p>
+  </section>
+
+  <h2>만든 이유</h2>
+  <p>음식점·카페·베이커리 사장님은 매일 같은 계산을 반복합니다. “이 메뉴를 이 가격에 팔면 남는 게 있나?”, “배민과 쿠팡이츠 중 어디에 힘을 줘야 하나?”, “월말에 부가세로 얼마를 남겨야 하나?” 엑셀로 만들면 요율이 바뀔 때마다 수식이 깨지고, 계산기 앱은 한 앱만 계산합니다.</p>
+  <p>그래서 세 가지를 한 화면에 모았습니다. <strong>① 한 건 실수령·적정가 역산 ② 홀·포장·배달 비교와 1장 리포트 ③ 월 손익 시뮬레이터.</strong> 회원가입도, 설치도, 서버도 없습니다. 브라우저를 열면 바로 계산됩니다.</p>
+
+  <h2>계산 원칙</h2>
+  <ol>
+    <li><strong>표기 요율은 부가세 별도로 다룹니다.</strong> 배민·쿠팡이츠·요기요의 요율과 배달비는 부가세 별도 표기이므로, 화면에서 10%를 더해 차감합니다(끌 수 있습니다).</li>
+    <li><strong>부가세는 내 돈으로 세지 않습니다.</strong> 정산금, 부가세 예수금, 실수령액을 나눠 보여 줍니다. 일반과세자는 매출세액에서 수수료·배달비의 매입세액을 뺍니다.</li>
+    <li><strong>모르는 값은 비워 두거나 ‘계약 확인’으로 표시합니다.</strong> 요기요 외부결제이용료처럼 공개되지 않은 값은 기본 가정값을 쓰고 배지를 붙였습니다. 모든 요율은 직접 수정할 수 있습니다.</li>
+    <li><strong>수요는 예측하지 않습니다.</strong> “얼마에 팔아야 남는가”의 최소 가격을 알려 주는 도구이고, 가격을 올리면 주문이 줄어드는 효과는 계산하지 않습니다.</li>
+  </ol>
+
+  <h2>요율 출처</h2>
+  <p>2026년 12월 16일에 아래 1차 안내를 확인했습니다. 표와 링크는 <a href="guide/delivery-fees-2026.html">2026 배달앱 수수료 정리</a>에 그대로 정리했습니다.</p>
+  <ul>
+    <li>배달의민족 외식업광장 — 배민배달 상생요금제, 지역별 할인 배달비, 가게배달·픽업 요금, 2026년 하반기 우대수수료</li>
+    <li>쿠팡이츠 — 사장님 요금제 정책(2026-04-01 시행), 사장님 포털 서비스 이용요금</li>
+    <li>요기요 파트너 — 요기요라이트 요금제, 성과 기반 이용료</li>
+    <li>농림축산식품부 — 배달플랫폼-입점업체 상생협의체 보도자료(2024-11)</li>
+  </ul>
+
+  <h2>한계</h2>
+  <ul>
+    <li>구간(배민·쿠팡이츠)과 성과 구간(요기요)은 가게마다 다릅니다. 정산서·셀프서비스의 실제 값을 넣어야 정확합니다.</li>
+    <li>광고비(우리가게클릭 등), 배달팁 할인, 본사 계약 조건은 별도입니다.</li>
+    <li>세무 신고를 대신하지 않습니다. 부가세·소득세 계산은 세무사·홈택스 자료로 확인하세요.</li>
+    <li>계산 결과는 참고용이며, 실제 정산 금액은 각 앱의 정산서가 최종 기준입니다.</li>
+  </ul>
+
+  <h2>운영</h2>
+  <p>배달한장은 1인 온라인 스튜디오가 만든 무료 도구입니다. 서버 비용 없이 정적 파일로 동작하고, 입력값은 브라우저 밖으로 나가지 않습니다. 문의·오류 제보는 <a href="mailto:xxxu010@naver.com">xxxu010@naver.com</a>으로 받습니다.</p>
+
+  <div class="cta" style="margin-top:26px">
+    <h2>바로 계산해 보세요</h2>
+    <p>메뉴 하나, 원가, 판매가만 넣으면 3사 실수령액과 적정가가 나옵니다.</p>
+    <a class="btn primary" href="index.html">계산기 열기</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>배달한장 v1.0 · 요율 기준일 2026-12-16</span>
+    <nav aria-label="약관·안내">
+      <a href="index.html">계산기</a>
+      <a href="guide/delivery-fees-2026.html">수수료 정리</a>
+      <a href="guide/menu-price.html">메뉴 가격</a>
+      <a href="privacy.html">개인정보</a>
+      <a href="terms.html">이용약관</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
