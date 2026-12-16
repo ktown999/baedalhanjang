@@ -328,6 +328,7 @@ table.data tfoot td { font-weight: 800; border-top: 1.5px solid var(--line-stron
 .site-footer .cb-cross { margin: 14px auto 0; max-width: 52rem; font-size: .82rem; line-height: 1.6; color: var(--ink-3); }
 .site-footer .cb-cross a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 2px; }
 .site-footer .cb-cross a:hover { color: var(--brand-ink); }
+.site-footer .cb-cross + .cb-cross { margin-top: 6px; }
 .toast {
   position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px);
   background: var(--ink); color: var(--bg); padding: 10px 18px; border-radius: 999px;
